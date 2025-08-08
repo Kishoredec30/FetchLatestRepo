@@ -1,0 +1,102 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #f4f4f4;
+}
+
+.App {
+  padding-bottom: 60px; /* For bottom nav */
+}
+
+.top-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 1rem;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.repo-list {
+  padding: 1rem;
+}
+
+.repo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+}
+
+.repo-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.repo-author {
+  margin-top: 8px;
+}
+
+.username {
+  font-weight: bold;
+  color: #333;
+}
+
+.repo-stars {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+}
+
+.stars {
+  font-weight: bold;
+  color: #f39c12;
+  margin-left: 1rem;
+  white-space: nowrap;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 0.5rem 0;
+  border-top: 1px solid #ccc;
+  z-index: 99;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #555;
+  cursor: pointer;
+}
+
+.tab-btn .icon {
+  margin-bottom: 4px;
+  font-size: 1.2rem;
+}
+
+.tab-btn.active {
+  color: #000;
+  font-weight: bold;
+}
+
+.loading {
+  text-align: center;
+  padding: 1rem;
+}
