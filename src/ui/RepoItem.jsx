@@ -16,6 +16,7 @@ const RepoItem = ({ repo }) => {
         <h3>{repo.name}</h3>
         <p>{repo.description}</p>
         <div className="repo-author">
+          <img src={repo.owner.avatar_url} alt="avatar" className="avatar" />
           <span className="username">@{repo.owner.login}</span>
         </div>
       </div>

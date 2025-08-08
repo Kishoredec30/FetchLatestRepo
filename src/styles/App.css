@@ -40,12 +40,23 @@ body, html {
 }
 
 .repo-author {
+  display: flex;
+  align-items: center;
   margin-top: 8px;
+  gap: 8px;
+  flex-wrap: nowrap;
 }
 
 .username {
   font-weight: bold;
   color: #333;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .repo-stars {
